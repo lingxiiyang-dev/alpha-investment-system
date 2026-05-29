@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-05-29",
+  "project": "alpha-investment-system",
+  "current_focus": [
+    "MRVL",
+    "NOK",
+    "ORCL",
+    "DELL",
+    "NBIS",
+    "LITE",
+    "4078.JP",
+    "00117.HK",
+    "UMC",
+    "BB"
+  ],
+  "principle": "将军赶路，不追小兔",
+  "ratings": {
+    "A": "核心主线",
+    "A-": "强逻辑核心观察",
+    "B+": "高弹性/稳健卫星",
+    "B": "小仓观察",
+    "B-": "小票雷达",
+    "C": "暂不优先"
+  }
+}
